@@ -10,6 +10,7 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 * 2 fly modes - Auto-level & Acro
 * web-based management portal for adjusting PIDs (use your bluetooth phone/tablet to configure, tune it, play videos and watch pictures)
 * log charting
+* ESC calibration
 * Raspberry Pi camera support
 * Bluetooth and USB controller support (i.e. PS3 gamepad)
 * MPU6050 / MPU9150 gyro
