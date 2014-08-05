@@ -2,7 +2,7 @@
 
 AvrMiniCopter is a fully featured, open-source flight controller designed to control quadcopters in X configuration.
 
-The main objective was to create a controller that is highly reliable, cheap and easy to build. 
+The main objective was to create a controller that is **highly reliable, cheap and easy to build**. 
 
 You will need AVR board (like Arduino) and Raspberry Pi. The AVR only activity is to read sensors and stabilise the quadcopters while Raspberry Pi is free to do any other tasks. Moreover, you can play around with Raspberry Pi and program it as you want without affecting the overall performance and stability of your quadcopter.
 
