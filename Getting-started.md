@@ -24,6 +24,8 @@ To do so you can use either of:
 * Serial/UART connection
 * Plug your SD card to a card reader on your PC/Mac
 
+Once done, restart RPi and connect to the Bluetooth network. You can then ssh to it on root@10.0.1.1, password: rpicopter.
+
 ### Use your existing Raspberry Pi OS
 Work in progress...
 
