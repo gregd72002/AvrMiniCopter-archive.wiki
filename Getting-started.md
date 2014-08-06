@@ -8,5 +8,32 @@ These are:
 The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 256Mb).
 
 In any case the first thing you will need is to interface Raspberry Pi with Arduino/AVR over SPI.
+
 See [Wiring](https://github.com/rpicopter/AvrMiniCopter/wiki/Wiring) for more details.
 
+### Use provided image
+* Wire up everything (do not mount any propellers)
+* Download and flash the image
+* Plug USB Bluetooth dongle
+* Power up your RPi
+* Connect over bluetooth
+
+To connect over bluetooth you will need to add you bluetooth device address to /etc/bluetooth/pin file.
+To do so you can use either of:
+* USB keyboard & monitor
+* Serial/UART connection
+* Plug your SD card to a card reader on your PC/Mac
+
+### Use your existing Raspberry Pi OS
+Work in progress...
+
+Basic steps:
+* Setup Apache + PHP
+* Git clone AvrMiniCopter and issue make in RPi folder to compile avrcontroller & avrspi
+* Git clone Utils folder for WWW
+* Connect your RPi
+
+### Custom approach
+Work in progress...
+
+You can use any scripting and/or programming language. Use AVRSPI provided for communication.
