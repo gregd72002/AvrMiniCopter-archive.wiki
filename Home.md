@@ -23,7 +23,7 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 * GPS & Waypoint navigation
 
 ## Requirements
-* AVR board (i.e. Arduino Pro mini 16Mhz)
+* AVR board (i.e. Arduino Pro mini 16Mhz, 32kb)
 * MPU6050 or MPU9150 gyro
 * Raspberry Pi (any model) + optional camera
 * BMP085 / BMP180 barometer (optional)
