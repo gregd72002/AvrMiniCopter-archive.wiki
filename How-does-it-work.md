@@ -10,7 +10,7 @@ The main work is done by the software on AVR board. It reads gyro sensor, comput
 As developer, you should ensure the right command is sent to AVR. This is all!
 
 The current controller configuration expects to receive a command every 900ms or earlier. Otherwise, it will assume your RPi has malfunctioned and will generate the default safety PWM signal (motors off).
-Of course, receiving a command every 900ms might not be enough (but still will keep your quadcopter stable as the AVR stabilisation loop runs on 200Hz loop regardless)! In my current setup I’m sending a command every 50ms and this works like a charm!
+Of course, receiving a command every 900ms might not be enough (but still will keep your quadcopter stable as the AVR stabilisation loop runs on 200Hz loop regardless)! In my current setup I’m sending a commands every 50ms and this works like a charm!
 
 The commands are sent over SPI. The basic command has a type and a value (and CRC which is computed automatically). 
 
