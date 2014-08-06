@@ -19,7 +19,7 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 ## Roadmap
 * Altitude hold
 * support for WIFI controllers (Android & IOS)
-* Radio control transmitters
+* Radio control transmitters (should be very straight forward given you can hook it up to RPi)
 * GPS & Waypoint navigation
 
 ## Requirements
@@ -28,4 +28,3 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 * Raspberry Pi (any model) + optional camera
 * BMP085 / BMP180 barometer (optional)
 * Bluetooth USB dongle & PS3 controller
-
