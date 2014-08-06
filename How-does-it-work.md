@@ -14,7 +14,8 @@ Of course, receiving a command every 900ms might not be enough (but still will k
 
 The commands are sent over SPI. The basic command has a type and a value (and CRC which is computed automatically). 
 
-List of commands
+**List of commands**
+
 There are 2 types of commands: setup/configuration and inflight. You should avoid sending configuration command during inflight and this might cause unexpected results.
 
 For setup/configuration commands you will need to look at rpi/main.c file (function sendConfig).
