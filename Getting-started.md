@@ -1,4 +1,4 @@
-There are number of ways of getting you started. These are different depending on what you need.
+There are number of ways of getting you started depending on what you need.
 
 These are:
 * use the provided image
