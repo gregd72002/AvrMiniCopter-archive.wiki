@@ -30,6 +30,8 @@ The web interface: http://10.0.1.1
 
 Please note, at the current stage this has been tested on Mac OSX, Linux Ubuntu and Android devices. iOS devices are WIP.
 
+To flash your Arduino - copy the image/hex file into /avr folder and RPi will take care of it.
+
 ### Use your existing Raspberry Pi OS
 Work in progress...
 
