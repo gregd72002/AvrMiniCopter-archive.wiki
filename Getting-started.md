@@ -5,7 +5,7 @@ These are:
 * use your existing Raspberry Pi OS (i.e. Raspbian)
 * custom approach
 
-The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 256Mb).
+The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 128Mb).
 
 In any case the first thing you will need is to interface Raspberry Pi with Arduino/AVR over SPI.
 
