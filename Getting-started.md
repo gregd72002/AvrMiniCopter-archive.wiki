@@ -15,7 +15,7 @@ See [Wiring](https://github.com/rpicopter/AvrMiniCopter/wiki/Wiring) for more de
 * Wire up everything (do not mount any propellers)
 * Download and flash the image
 * Plug USB Bluetooth dongle
-* Power up your RPi
+* Power up your RPi (this will take a minute or two while your RPi reboots 2 times when booted for the first time)
 * Connect over bluetooth
 
 To connect over bluetooth you will need to add you bluetooth device address to /etc/bluetooth/pin file.
