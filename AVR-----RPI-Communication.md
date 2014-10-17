@@ -41,3 +41,13 @@ CONTROLLS:
 | 15      | altitude hold - 0:off, 1:on  |
 | 16      | target altitude  |
 | 20-22   | trims - yaw, pitch, roll  |
+| 255     | ping, request status update  |
+
+
+### AVR -> RPi
+
+| Type    | Remarks       |
+| ------- |:--------------------------------:|
+| 1       | number of config items to follow |
+| 2       | logging mode      |
+| 3       | flight mode (stabilise / acro) |
