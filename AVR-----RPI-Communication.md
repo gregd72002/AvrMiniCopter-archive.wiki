@@ -33,6 +33,7 @@ CONFIG:
 
 
 CONTROLLS:
+
 | Type    | Remarks       |
 | ------- |:--------------------------------:|
 | 10-13   | yaw, pitch, roll, throttle  |
