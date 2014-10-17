@@ -20,8 +20,7 @@ CONFIG:
 | 9       | mpu addr      |
 | 17      | motor min PWM      |
 | 18      | motor max PWM      |
-| 20-22   | trims - yaw, pitch, roll  |
-| 70-74   | accel pid |
+| 70-74   | accel pid (max, imax, Kp, Ki, Kd) |
 | 80-84   | altitude pid |
 | 90-94   | vertical speed pid |
 | 100-104 | yaw rate pid |
@@ -34,3 +33,10 @@ CONFIG:
 
 
 CONTROLLS:
+| Type    | Remarks       |
+| ------- |:--------------------------------:|
+| 10-13   | yaw, pitch, roll, throttle  |
+| 14      | currently measured altitude in cm  |
+| 15      | altitude hold - 0:off, 1:on  |
+| 16      | target altitude  |
+| 20-22   | trims - yaw, pitch, roll  |
