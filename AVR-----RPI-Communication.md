@@ -48,6 +48,6 @@ CONTROLLS:
 
 | Type    | Remarks       |
 | ------- |:--------------------------------:|
-| 1       | number of config items to follow |
-| 2       | logging mode      |
-| 3       | flight mode (stabilise / acro) |
+| 1       | ... |
+| 2       | ...      |
+| 3       | ... |
