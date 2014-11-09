@@ -12,4 +12,4 @@ As developer, you should ensure the right command is sent. This is all, not need
 The current controller configuration expects to receive a command every 900ms or earlier. Otherwise, it will assume your RPi has malfunctioned and will generate the default safety PWM signal (motors off).
 Receiving a command every 900ms might not be enough (but still will keep your quadcopter stable as the AVR stabilisation loop runs on 200Hz loop regardless). In my current setup I’m sending a commands every 50ms and this works like really well.
 
-For command see: https://github.com/rpicopter/AvrMiniCopter/wiki/AVR-----RPI-Communication
+For more info please see: https://github.com/rpicopter/AvrMiniCopter/wiki/AVR-----RPI-Communication
