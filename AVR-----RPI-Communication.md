@@ -1,53 +1,23 @@
-For the purpose of AvrMiniCopter a bi-directional protocol has been devised. It works over SPI.
+For the purpose of AvrMiniCopter a bi-directional protocol has been devised. It works over SPI however IP socket interface has been provided for simplicity. This is done by AVRSPI program.
 
-On RPi -> AVR channel control messages are sent like configuration options and actual controller request like yaw, pitch, roll, throttle.
+AVR <--- spi ---> AVRSPI <--- socket ---> CLIENTS
 
-AVR -> RPi channel currently is only used for logging and diagnostics.
+AVRSPI creates a server on port 1030 to which clients can connect.
+Clients send control messages (like configuration and requests). This is then received by AVRSPI and forwarded into AVR over SPI.
 
-Each message consists of 4 bytes [type:uint8, value:int16, crc8:uint8]
-
-### RPi -> AVR
-
-CONFIG:
-
-| Type    | Remarks       |
-| ------- |:--------------------------------:|
-| 1       | number of config items to follow |
-| 2       | logging mode      |
-| 3       | flight mode (stabilise / acro) |
-| 4       | gyro orientation      |
-| 5-8     | motor pin, FL,BL,FR,BR |
-| 9       | mpu addr      |
-| 17      | motor min PWM      |
-| 18      | motor max PWM      |
-| 70-74   | accel pid (max, imax, Kp, Ki, Kd) |
-| 80-84   | altitude pid |
-| 90-94   | vertical speed pid |
-| 100-104 | yaw rate pid |
-| 110-114 | pitch rate pid |
-| 120-124 | roll rate pid |
-| 130     | acro pid |
-| 200-204 | yaw stab pid |
-| 210-214 | pitch stab pid |
-| 220-224 | roll stab pid |
+On the back channel (AVR to RPi) this is only used for logging and diagnostics.
 
 
-CONTROLLS:
+### Clients
+3 clients are currently provided and maintained:
 
-| Type    | Remarks       |
-| ------- |:--------------------------------:|
-| 10-13   | yaw, pitch, roll, throttle  |
-| 14      | currently measured altitude in cm  |
-| 15      | altitude hold - 0:off, 1:on  |
-| 16      | target altitude  |
-| 20-22   | trims - yaw, pitch, roll  |
-| 255     | ping, request status update  |
+* avrcontroller - fully featured rpicopter controller that handles configuration and joystick
+* avrspi_cmd - command line client
+* avrspi_buf - buffering, read-only client - used by web interface to display any messages from AVR
 
+### Communication
+You can communicate directly with AVR using avrspi_cmd. This takes 2 arguments: type and value
 
-### AVR -> RPi
+Type ranges from 1 - 255 (1 byte) and value from -32768 to 32767 (2 bytes).
 
-| Type    | Remarks       |
-| ------- |:--------------------------------:|
-| 1       | ... |
-| 2       | ...      |
-| 3       | ... |
+For exact list of command please refer to: https://github.com/rpicopter/utils/blob/master/root/var/www/debug_help.txt
