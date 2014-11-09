@@ -33,11 +33,10 @@ Please note, at the current stage this has been tested on Mac OSX, Linux Ubuntu 
 To flash your Arduino - copy the image/hex file into /avr folder and RPi will take care of it.
 
 ### Use your existing Raspberry Pi OS
-Work in progress...
-
-Basic steps:
+* ensure you have /dev/spi* devices (SPIDEV kernel module loaded)
 * Setup Apache + PHP
-* Git clone AvrMiniCopter and issue make in RPi folder to compile avrcontroller & avrspi
+* Git clone AvrMiniCopter and issue make in RPi folder to compile avrcontroller & avrspi* 
+* compile arduino code - see arduino folder; this will create build*/ardunio.hex which you will need to flash onto your arduino
 * Git clone Utils folder for WWW
 * Connect your RPi
 
