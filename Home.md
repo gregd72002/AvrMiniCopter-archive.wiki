@@ -9,6 +9,8 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 ## Features
 * 2 fly modes - Auto-level & Acro
 * Altitude hold
+* Learner mode
+* Real time charting
 * web-based management portal for adjusting PIDs (use your bluetooth phone/tablet to configure, tune it, play videos and watch pictures, review flight logs & debug)
 * log charting
 * ESC calibration
@@ -18,9 +20,7 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 * BMP085 / BMP180 barometer
 
 ## Roadmap
-* Real time charting
 * support for WIFI controllers (Android & IOS)
-* Radio control transmitters (should be very straight forward given you can hook it up to RPi)
 * GPS & Waypoint navigation
 
 ## Requirements
