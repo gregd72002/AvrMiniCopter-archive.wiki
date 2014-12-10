@@ -10,3 +10,6 @@ You can:
 * View/Chart logs
 * View/Manage images/videos taken by RPi
 * Debug
+
+![](https://raw.githubusercontent.com/rpicopter/AvrMiniCopter-images/master/images/www-menu.png)
+![](https://raw.githubusercontent.com/rpicopter/AvrMiniCopter-images/master/images/www-accel.png)
