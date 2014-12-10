@@ -1,5 +1,3 @@
-WIP
-
 You can:
 * calibrate ESCs
 * configure your receiver
