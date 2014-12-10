@@ -6,14 +6,14 @@ Hobbyking.com is your friend so is eBay and loads of patience! :)
 - to start off invest in an robust frame (i.e. aluminium); you will crash your quadcopter often and you do not want to spend weeks every time rebuilding it; at the beginning do not care much about weight of the quadcopter 
 - do not rush, plan as much as possible, ask people around
 
-### Quadcopter - 2
+### Quadcopter
 * Flyduino 25cm
 * Afro ESC Slim 20 Amp x4
 * Odroid - W
 * Battery 5200 mAh 3s
 * Motors: Sunnysky X2212-980kv
 
-### Quadcopter - 1
+### Quadcopter (old)
 * Frame: HobbyKing Mini Quadcopter Frame V1 - 539mm (if you think of buying one - get more of them + gorilla glue)
 * ESC: Afro ESC 20 Amp x4
 * Motors: Turnigy Multistar 2209 980Kv x4 (too powerful for the flimsy frame, you will need some DIY skills to get it fitted and strengthen the frame)
