@@ -23,7 +23,6 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 
 ## TODO
 * fix glitches in WWW interface
-* GPS & Waypoint navigation
 
 ## Requirements
 * AVR board (i.e. Arduino Pro mini 16Mhz, 32kb)
