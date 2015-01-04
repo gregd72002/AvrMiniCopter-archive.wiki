@@ -11,6 +11,8 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 * Altitude hold
 * Learner mode
 * Real time charting
+* FPV (with Android device)
+* WIFI support
 * web-based management portal for adjusting PIDs (use your bluetooth phone/tablet to configure, tune it, play videos and watch pictures, review flight logs & debug)
 * log charting
 * ESC calibration
@@ -19,8 +21,8 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 * MPU6050 / MPU9150 gyro
 * BMP085 / BMP180 barometer
 
-## Roadmap
-* support for WIFI controllers (Android & IOS)
+## TODO
+* fix glitches in WWW interface
 * GPS & Waypoint navigation
 
 ## Requirements
