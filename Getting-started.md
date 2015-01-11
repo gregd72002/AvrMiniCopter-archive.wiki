@@ -4,7 +4,7 @@ These are:
 * use the provided image
 * use your existing Raspberry Pi OS (i.e. Raspbian)
 
-The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 128Mb).
+The easiest way is to download the provided Raspberry Pi image and flash it into SD card (min 256Mb).
 
 In any case the first thing you will need is to interface Raspberry Pi with Arduino/AVR over SPI.
 
@@ -14,7 +14,7 @@ See [Wiring](https://github.com/rpicopter/AvrMiniCopter/wiki/Wiring) for more de
 * Wire up everything (do not mount any propellers)
 * Download and flash the image
 * Plug WIFI dongle
-* Power up your RPi (this will take a minute or two while your RPi reboots 2 times when booted for the first time)
+* Power up your RPi (this will take a minute or two while your RPi reboots 2 times when booting for the first time)
 * RPiCopter WIFI network will appear - default passcode is 01234
 
 If you prefer to use bluetooth connection you will need to enter your bluetooth device address into /etc/bluetooth/pin file.
