@@ -27,7 +27,7 @@ You will need AVR board (like Arduino Pro Mini) and Raspberry Pi or similar (SPI
 ## Requirements
 * AVR board (i.e. Arduino Pro mini 16Mhz, 32kb)
 * MPU6050 or MPU9150 gyro
-* Raspberry Pi (any model) + optional camera
+* Odroid-W or Raspberry Pi (any model) + optional camera
 * BMP085 / BMP180 barometer
 * PS3 controller (you can get away without them and use keyboard if you really want)
 * Bluetooth USB dongle or USB WIFI dongle with Android device
