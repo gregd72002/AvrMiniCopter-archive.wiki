@@ -1,9 +1,10 @@
-* "Why does AvrMiniCopter boot two times?":#twoboots
+* Why does AvrMiniCopter boot two times?:#twoboots
+* How do I connect over bluetooth:#btconn
 
 <a name="twoboots"/><b>Q: Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
 
-### What is the password?
+<a name="twoboots"/><b>Q: What is the password?</b>
 SSH password: rpicopter
 Ad-hoc WEP password: 01234
 AP WPA password: 01234567
