@@ -19,7 +19,9 @@
 
 
 <a name="avrflash"/><b>Q: How do I flash Arduino?</b>
-You will need to place your AVR image file into /avr/ folder. AvrMiniCopter monitors this folder and will try to flash it. It will be deleted once processed.
+You will need to place your AVR image file into /avr/ folder. AvrMiniCopter monitors this folder and will try to flash it. The dropped file will be deleted once processed.
+
+You can use "scp" to transfer files. 
 
 <a name="twoboots"/><b>Q: Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
