@@ -7,6 +7,7 @@
 * "What is AvrMiniCopter IP address?":#ip
 * "How do I change WIFI settings?":#wifichange
 * "How do I test my setup?":#setuptest
+* "What range will I be getting?":#range
 
 <a name="start"/><b>Q: How do I start?</b>
 1) Wire up everything
@@ -59,3 +60,8 @@ You can also connect AvrMiniCopter to your existing Access Point. To do so:
 Navigate to AvrMiniCopter WWW, select "Live Charts" and select "Accel". This should start showing u acceleration values for your AvrMiniCopter. This proves that the communication between IMU<->AVR<->ODROID is working as it should.
 
 You can also use "Websock Debug" to send direct messages to AVR and check for correct response. See help on "Websock Debug" screen.
+
+<a name="range"/><b>Q: What range will I be getting?</b>
+This very much depends on the devices used. In terms of bluetooth this will be limited to around 50 meters.
+For Wifi this will vary greatly and can be as big as a few kilometres with the right setup.
+http://forum.xda-developers.com/showthread.php?t=1916898&page=25
