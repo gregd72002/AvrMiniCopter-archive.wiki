@@ -1,4 +1,5 @@
-#### Why does AvrMiniCopter boot two times?
+* "Why does AvrMiniCopter boot two times?":#twoboots
+<b><a name="goals">Q:</a> Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
 
 ### What is the password?
