@@ -1,6 +1,9 @@
 * "Why does AvrMiniCopter boot two times?":#twoboots
 * "What is the password?":#pass
 * "How do I connect over bluetooth?":#btconn
+* "How do I connect over Wifi?":#wificonn
+* "What is AvrMiniCopter IP address?":#ip
+* "How do I change WIFI settings?":#wifichange
 
 <a name="twoboots"/><b>Q: Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
@@ -15,15 +18,15 @@ AvrMiniCopter implements Bluetooth PAN networking.
 For security reasons you will need to enter your client device MAC address into /etc/wireless/pin
 Reboot and retry.
 
-### How do I connect over Wifi
+<a name="wificonn"/><b>Q: How do I connect over Wifi</b>
 By default AvrMiniCopter creates a Ad-Hoc hotspot. You can connect to it using your wireless device.
 Please note that Android devices do not fully support Ad-hoc networking and as such you might need to use a different device.
 
-### What is AvrMiniCopter IP address
+<a name="ip"/><b>Q: What is AvrMiniCopter IP address</b>
 WIFI network IP: 10.0.2.1
 If you are using bluetooth the IP is: 10.0.1.1
 
-### How do I change WIFI settings?
+<a name="wifichange"/><b>Q: How do I change WIFI settings?</b>
 If you have network connection to AvrMiniCopter, open you internet browser and navigate to the IP address of AvrMiniCopter. Choose "Wifi Settings".
 
 Edit "wifi.sh", lines 76-78:
