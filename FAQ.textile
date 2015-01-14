@@ -1,15 +1,16 @@
-* Why does AvrMiniCopter boot two times?:#twoboots
-* How do I connect over bluetooth:#btconn
+* "Why does AvrMiniCopter boot two times?":#twoboots
+* "What is the password?":#pass
+* "How do I connect over bluetooth?":#btconn
 
 <a name="twoboots"/><b>Q: Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
 
-<a name="twoboots"/><b>Q: What is the password?</b>
+<a name="pass"/><b>Q: What is the password?</b>
 SSH password: rpicopter
 Ad-hoc WEP password: 01234
 AP WPA password: 01234567
 
-### How do I connect over bluetooth
+<a name="btconn"/><b>Q: How do I connect over bluetooth</b>
 AvrMiniCopter implements Bluetooth PAN networking. 
 For security reasons you will need to enter your client device MAC address into /etc/wireless/pin
 Reboot and retry.
