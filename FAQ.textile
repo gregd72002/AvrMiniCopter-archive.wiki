@@ -1,9 +1,19 @@
+* "How do I start?":#start
+* "How do flash connected Arduino?":#avrflash
 * "Why does AvrMiniCopter boot two times?":#twoboots
 * "What is the password?":#pass
 * "How do I connect over bluetooth?":#btconn
 * "How do I connect over Wifi?":#wificonn
 * "What is AvrMiniCopter IP address?":#ip
 * "How do I change WIFI settings?":#wifichange
+* "How do flash connected Arduino?":#avrflash
+
+<a name="start"/><b>Q: How do I start?</b>
+1) Wire up everything
+2) Flash
+3) Power up
+4) connect using Wifi or Bluetooth (Serial connection is also active but used for debugging)
+5) Fire up your computer browser and navigate to AvrMiniCopter IP address
 
 <a name="twoboots"/><b>Q: Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
@@ -37,3 +47,7 @@ createSoftAPNetwork is an experimental option for devices that do not support AP
 You can also connect AvrMiniCopter to your existing Access Point. To do so:
 1) edit "wifi.sh" line 5 and enter your AP name
 2) edit "wpa_supplicant.conf" to reflect your network security
+
+<a name="avrflash"/><b>Q: How do flash connected Arduino?</b>
+You will need to place your AVR image file into /avr/ folder. AvrMiniCopter monitors this folder and will try to flash it. It will be deleted once processed.
+
