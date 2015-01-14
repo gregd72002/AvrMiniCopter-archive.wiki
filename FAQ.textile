@@ -63,5 +63,5 @@ You can also use "Websock Debug" to send direct messages to AVR and check for co
 
 <a name="range"/><b>Q: What range will I be getting?</b>
 This very much depends on the devices used. In terms of bluetooth this will be limited to around 50 meters.
-For Wifi this will vary greatly and can be as big as a few kilometres with the right setup.
+For Wifi this will vary greatly and can be as long as a few kilometres with the right setup.
 http://forum.xda-developers.com/showthread.php?t=1916898&page=25
