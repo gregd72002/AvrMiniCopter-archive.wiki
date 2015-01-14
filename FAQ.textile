@@ -6,15 +6,15 @@
 * "How do I connect over Wifi?":#wificonn
 * "What is AvrMiniCopter IP address?":#ip
 * "How do I change WIFI settings?":#wifichange
-* "How do flash connected Arduino?":#avrflash
 * "How do I test my setup?":#setuptest
 
 <a name="start"/><b>Q: How do I start?</b>
 1) Wire up everything
-2) Flash
+2) Flash you RPI image onto SD card
 3) Power up
 4) connect using Wifi or Bluetooth (Serial connection is also active but used for debugging)
-5) Fire up your computer browser and navigate to AvrMiniCopter IP address
+5) Fire up your computer browser and navigate to AvrMiniCopter IP address for further configuration
+6) Flash provided Arduino image
 
 
 <a name="avrflash"/><b>Q: How do I flash Arduino?</b>
