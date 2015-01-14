@@ -1,5 +1,5 @@
 * "How do I start?":#start
-* "How do flash connected Arduino?":#avrflash
+* "How do I flash Arduino image?":#avrflash
 * "Why does AvrMiniCopter boot two times?":#twoboots
 * "What is the password?":#pass
 * "How do I connect over bluetooth?":#btconn
