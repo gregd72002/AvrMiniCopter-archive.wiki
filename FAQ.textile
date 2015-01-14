@@ -26,6 +26,7 @@ AvrMiniCopter will boot twice only on the very first boot. This is to setup and 
 
 <a name="pass"/><b>Q: What is the password?</b>
 SSH password: rpicopter
+Bluetooth password: 0000
 Ad-hoc WEP password: 01234
 AP WPA password: 01234567
 
