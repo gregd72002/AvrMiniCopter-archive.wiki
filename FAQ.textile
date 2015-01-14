@@ -52,7 +52,7 @@ You can also connect AvrMiniCopter to your existing Access Point. To do so:
 <a name="avrflash"/><b>Q: How do flash connected Arduino?</b>
 You will need to place your AVR image file into /avr/ folder. AvrMiniCopter monitors this folder and will try to flash it. It will be deleted once processed.
 
-<a name="setuptest"/><b>How do I test my setup?</b>
+<a name="setuptest"/><b>Q: How do I test my setup?</b>
 Navigate to AvrMiniCopter WWW, select "Live Charts" and select "Accel". This should start showing u acceleration values for your AvrMiniCopter. This proves that the communication between IMU<->AVR<->ODROID is working as it should.
 
 You can also use "Websock Debug" to send direct messages to AVR and check for correct response. See help on "Websock Debug" screen.
