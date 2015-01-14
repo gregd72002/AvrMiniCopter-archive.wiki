@@ -16,8 +16,13 @@
 4) connect using Wifi or Bluetooth (Serial connection is also active but used for debugging)
 5) Fire up your computer browser and navigate to AvrMiniCopter IP address
 
+
+<a name="avrflash"/><b>Q: How do I flash Arduino?</b>
+You will need to place your AVR image file into /avr/ folder. AvrMiniCopter monitors this folder and will try to flash it. It will be deleted once processed.
+
 <a name="twoboots"/><b>Q: Why does AvrMiniCopter boot two times?</b>
 AvrMiniCopter will boot twice only on the very first boot. This is to setup and tweak the operating system.
+
 
 <a name="pass"/><b>Q: What is the password?</b>
 SSH password: rpicopter
@@ -48,9 +53,6 @@ createSoftAPNetwork is an experimental option for devices that do not support AP
 You can also connect AvrMiniCopter to your existing Access Point. To do so:
 1) edit "wifi.sh" line 5 and enter your AP name
 2) edit "wpa_supplicant.conf" to reflect your network security
-
-<a name="avrflash"/><b>Q: How do flash connected Arduino?</b>
-You will need to place your AVR image file into /avr/ folder. AvrMiniCopter monitors this folder and will try to flash it. It will be deleted once processed.
 
 <a name="setuptest"/><b>Q: How do I test my setup?</b>
 Navigate to AvrMiniCopter WWW, select "Live Charts" and select "Accel". This should start showing u acceleration values for your AvrMiniCopter. This proves that the communication between IMU<->AVR<->ODROID is working as it should.
