@@ -3,7 +3,7 @@
 
 - controller request (yaw, pitch, roll, throttle) should not be send more often than every 50ms, otherwise buffer overflow might occur. Good practice is to consolidate all the requests into a single packet and send it out every >=50ms
 
-- throttle messages should be directly passed from the controller to AvrMiniCopter (no proxies should be used)
+- throttle messages should be directly passed to AvrMiniCopter (without the use of any proxies)
 	- this is to ensure that if the controller malfunctions or disconnects, AvrMiniCopter will stop receiving throttle information
 
 - for altitude hold to work, the throttle still needs to be passed to AvrMiniCopter (this ensures that the controller is stil functioning correctly)
